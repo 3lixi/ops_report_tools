@@ -1,0 +1,12 @@
+2026-02-05 08:11:20 | ERROR | api | Unhandled exception
+2026-02-05 08:11:21 | INFO | auth | User login success
+2026-02-05 08:11:22 | WARN | api | Slow response
+2026-02-05 08:11:23 | ERROR | db | Database timeout
+2026-02-05 08:11:24 | INFO | api | GET /home 200
+2026-02-05 08:11:25 | WARN | disk | Disk almost full
+2026-02-05 08:11:26 | INFO | auth | Session refreshed
+2026-02-05 08:11:27 | ERROR | api | Failed request
+2026-02-05 08:11:28 | WARN | cache | Cache miss
+2026-02-05 08:11:29 | INFO | storage | File uploaded successfully
+2026-02-05 08:11:30 | ERROR | db | Query failed
+2026-02-05 08:11:31 | INFO | scheduler | Job completed

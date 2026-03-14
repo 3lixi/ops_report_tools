@@ -1,0 +1,20 @@
+INCIDENT MINI-REPORT
+
+INFO: 5
+WARN: 3
+ERROR: 4
+
+Top services:
+api: 4
+auth: 2
+db: 2
+disk: 1
+cache: 1
+storage: 1
+scheduler: 1
+
+Sample ERROR logs:
+2026-02-05 08:11:20 | ERROR | api | Unhandled exception
+2026-02-05 08:11:23 | ERROR | db | Database timeout
+2026-02-05 08:11:27 | ERROR | api | Failed request
+2026-02-05 08:11:30 | ERROR | db | Query failed

@@ -1,0 +1,16 @@
+{
+  "level_counts": {
+    "ERROR": 4,
+    "INFO": 5,
+    "WARN": 3
+  },
+  "service_counts": {
+    "api": 4,
+    "auth": 2,
+    "db": 2,
+    "disk": 1,
+    "cache": 1,
+    "storage": 1,
+    "scheduler": 1
+  }
+}
